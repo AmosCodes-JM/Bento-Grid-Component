@@ -1,0 +1,169 @@
+:root {
+    --neutral-white: hsl(0, 0%, 100%);
+    --primary-purple: hsl(263, 55%, 52%);
+    --purple-50: hsl(260, 100%, 95%);
+    --purple-300: hsl(264, 82%, 80%);
+    --secondary-white: hsl(214, 17%, 92%);
+    --gray: hsl(0, 0%, 83%);
+    --neutral-black: Black: hsl(0, 0%, 7%)
+}
+
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 62.5%;
+}
+
+/* Base Stlying */
+#qoute-img {
+    display: none;
+}
+
+.profile-photo {
+    width: 50px;
+    border-radius: 50%;
+}
+
+
+
+/* Typograhpy Styling */
+body {
+    font-family: "Barlow Semi Condensed", sans-serif;
+    font-style: normal;
+
+    background-color: var(--gray);
+}
+
+.qoute-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    row-gap: 20px;
+    padding: 2rem;
+    
+    h2 {
+        font-size: 2.5rem;
+        font-weight: 600;
+    }
+
+    h3 {
+        font-size: 2rem;
+        font-weight: 300;
+    }
+    
+    p {
+        line-height: 35px;
+    }
+    
+
+    
+}
+
+/* Flex Layout Styling */
+
+.profile-info {
+    display: flex;
+    column-gap: 15px;
+
+    
+}
+
+/* Grid Design Layout */
+
+.bento-grid-container {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    margin: 6rem 3rem;
+
+    .bento-grid-1, 
+    .bento-grid-2, 
+    .bento-grid-3, 
+    .bento-grid-4, 
+    .bento-grid-5 {
+        border-radius: 1rem;
+        box-shadow: 15px 45px 35px  #9598a8;
+
+        .profile-para-1 {
+            font-size: 3rem;
+            font-weight: 700;
+        }
+        
+        .profile-para-2 {
+            font-size: 2.5rem;
+            font-weight: 400;
+        }
+    }
+    .bento-grid-1 {
+        grid-area: Grid1;
+        padding: 2.5rem;
+        color: hsl(264, 82%, 80%);
+        background-color: var(--primary-purple);
+    }
+    
+    .bento-grid-2 {
+        grid-area: Grid2;
+
+        background-color: #253a7c;
+        color: #fff;
+
+        p {
+            color: var(--purple-50);
+            font-weight: 300;
+        }
+    }
+    
+    .bento-grid-3 {
+        grid-area: Grid3;
+        background-color: hsl(0, 0%, 100%);
+        color: #253a7c;
+        padding: 2.5rem;
+                
+        p {
+            color: hsl(0, 0%, 0%);
+            font-weight: 300;
+        }
+    }
+    
+    .bento-grid-4 {
+        grid-area: Grid4 ;
+        
+        background-color: hsl(217, 32%, 8%);
+        color: #fff;
+
+        p {
+            color: var(--purple-50);
+            font-weight: 300;
+        }
+    }
+    
+    .bento-grid-5 {
+        grid-area: Grid5;
+
+        background-color: hsl(0, 0%, 100%);
+
+        p {
+            color: var(--purple-50);
+            font-weight: 300;
+            color: hsl(0, 0%, 7%);
+        }
+    }
+}
+    
+    
+
+
+
+.attribution { 
+    font-size: 0.6875rem; 
+    text-align: center; 
+}
+    
+.attribution a { 
+    color: hsl(228, 45%, 44%); 
+}
